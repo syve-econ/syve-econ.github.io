@@ -8,8 +8,8 @@ affiliation: Queen Mary University of London
 country: United Kingdom
 fields: "Microeconomics, Labor, Development, IO, International Economics"
 image: images/placeholder.jpg
-link: https://facebook.com/lekien.hoang
+link: https://www.linkedin.com/in/kienhl/
 email: hoangkien.h198@gmail.com
 links:
-  facebook: lekien.hoang
+  linkedin: "kienhl"
 ---

@@ -1,14 +1,14 @@
 ---
 name: "Chinh Hoang-Duc"
-description: "PhD Student, University of Manchester"
+description: "PhD Candidate, University of Manchester"
 role: phd
 order: 4
-position: PhD Student
+position: PhD Candidate
 affiliation: University of Manchester
 country: United Kingdom
 fields: 
 image: images/placeholder.jpg
-link: https://sites.google.com/view/chinhhoang-duc/research?authuser=0
+link: https://chinh-hoangduc.github.io/
 links:
-  home-page: "https://sites.google.com/view/chinhhoang-duc/research?authuser=0"
+  home-page: "https://chinh-hoangduc.github.io/"
 ---

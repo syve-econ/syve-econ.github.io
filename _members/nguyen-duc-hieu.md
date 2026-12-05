@@ -1,8 +1,11 @@
 ---
 name: "Nguyen-Duc Hieu"
-description: "SYVE member"
-role: postdoc
-position: Member
+description: "Analyst, IMF"
+role: member
+order: 6
+position: Research Analyst
+affiliation: IMF
+country: US
 image: images/placeholder.jpg
 link: https://hieuphay.com/
 links:

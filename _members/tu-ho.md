@@ -1,8 +1,8 @@
 ---
 name: "Tu Ho"
 description: "Student, Osaka School of Public Policy"
-role: student
-position: Student
+role: member
+position: PhD
 affiliation: Osaka School of Public Policy
 country: Japan
 image: images/placeholder.jpg
